@@ -21,3 +21,10 @@
 3. 検索を実行します
 4. 判例検索結果一覧に類似度スコアの降順に検索結果が出ます
 5. 結果の一つをクリックして、判例本文ビューアーに表示させます
+
+# ローカルでの使い方
+
+1.  `cd backend`
+2.  `python -m venv .venv`
+3.  `source .venv/bin/activate`
+4.  `pip install -r requirements.txt`

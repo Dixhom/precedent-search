@@ -9,6 +9,7 @@ cuda-toolkit==13.0.2
 fastapi==0.139.0
 filelock==3.29.6
 fsspec==2026.6.0
+fugashi==1.5.2
 greenlet==3.5.3
 h11==0.16.0
 hf-xet==1.5.1
