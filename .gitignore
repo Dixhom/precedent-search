@@ -7,3 +7,4 @@ data/text_formatted/
 data/text_outputs/
 data/.venv/
 backend/__pycache__/
+backend/.venv/
