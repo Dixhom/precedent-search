@@ -1,0 +1,9 @@
+app/
+frontend/dist/
+frontend/node_modules/
+data/embedding_model/
+data/pdf_downloads/
+data/text_formatted/
+data/text_outputs/
+data/.venv/
+backend/__pycache__/
