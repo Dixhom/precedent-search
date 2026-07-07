@@ -62,4 +62,5 @@ typer==0.26.8
 typing-inspection==0.4.2
 typing_extensions==4.16.0
 unicorn==2.1.4
+unidic-lite==1.0.8
 uvicorn==0.50.2

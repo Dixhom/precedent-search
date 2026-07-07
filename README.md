@@ -24,7 +24,12 @@
 
 # ローカルでの使い方
 
-1.  `cd backend`
-2.  `python -m venv .venv`
-3.  `source .venv/bin/activate`
-4.  `pip install -r requirements.txt`
+1. `cd backend`
+2. `python -m venv .venv`
+3. `source .venv/bin/activate`
+4. `pip install -r requirements.txt`
+5. `uvicorn main:app --reload` (バックエンドのサーバーを起動する)
+6. ターミナルをもう一つ起動する
+6. `cd ../frontend`
+7. `npm install`
+8. `npm run dev`
