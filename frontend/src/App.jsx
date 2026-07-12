@@ -1,5 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Scale, Search, BookOpen, FileText, Cpu } from 'lucide-react';
+import legalImage from './assets/legal.png';
+
+const API_BASE = import.meta.env.VITE_API_BASE || '/api';
 
 function App() {
   const [keyword, setKeyword] = useState('');
@@ -14,7 +17,7 @@ function App() {
 
   // Fetch all precedents on startup
   useEffect(() => {
-    fetch('/api/precedents')
+    fetch(`${API_BASE}/precedents`)
       .then((res) => {
         if (!res.ok) throw new Error('Failed to load precedents');
         return res.json();
@@ -38,7 +41,7 @@ function App() {
     }
 
     setIsSearching(true);
-    fetch('/api/search', {
+    fetch(`${API_BASE}/search`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -68,7 +71,7 @@ function App() {
     setIsLoadingContent(true);
     setViewerContent('');
 
-    fetch(`/api/precedents/${id}/content`)
+    fetch(`${API_BASE}/precedents/${id}/content`)
       .then((res) => {
         if (!res.ok) throw new Error('Failed to load content');
         return res.json();
@@ -88,7 +91,7 @@ function App() {
   return (
     <div>
       {/* Jumbotron Header */}
-      <header className="jumbotron">
+      <header className="jumbotron" style={{ backgroundImage: `linear-gradient(rgba(8, 12, 20, 0.8), rgba(8, 12, 20, 0.95)), url(${legalImage})` }}>
         <div className="title-container">
           <Scale className="title-icon" size={48} />
           <h1 className="app-title">Legal Search</h1>
@@ -127,8 +130,6 @@ function App() {
                 disabled={isSearching}
               >
                 <option value="ruri-large">ruri-large (日本語特化)</option>
-                <option value="bge-m3">bge-m3 (多言語・高性能)</option>
-                <option value="multilingual-e5-large">multilingual-e5-large</option>
               </select>
             </div>
 

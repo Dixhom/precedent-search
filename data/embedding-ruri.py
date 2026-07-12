@@ -40,6 +40,11 @@ def mean_pooling(model_output, attention_mask):
 
 def main():
     filenames, texts = load_texts()
+    # 10000件くらいあるが、全てembeddingするとサーバーでロードしたときメモリが食い尽くされるので
+    # 100件に絞る
+    filenames = filenames[:100]
+    texts = texts[:100]
+
     total_docs = len(texts)
     print(f"合計 {total_docs} 件のテキストを検出しました。")
     if total_docs == 0: return

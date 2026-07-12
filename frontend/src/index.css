@@ -34,7 +34,6 @@ body {
 /* Jumbotron */
 .jumbotron {
   position: relative;
-  background-image: linear-gradient(rgba(8, 12, 20, 0.8), rgba(8, 12, 20, 0.95)), url('/background/legal.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

@@ -8,3 +8,6 @@ data/text_outputs/
 data/.venv/
 backend/__pycache__/
 backend/.venv/
+test_imports*
+tmp_inspect_api.py
+legal_search.db.bak*
