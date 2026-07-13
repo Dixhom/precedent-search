@@ -10,3 +10,8 @@ backend/.venv/
 test_imports*
 tmp_inspect_api.py
 legal_search.db.bak*
+.vscode/
+.pytest_cache/
+app/precedent-search/data/text_formatted/
+app/precedent-search/data/embedding_model/
+app/precedent-search/frontend/dist/
