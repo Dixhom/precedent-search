@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.nginx
+    restart: always
+    # ホストへのポートマッピング(ports)は不要。リバースプロキシとネットワーク越しに話すため。
+    networks:
+      - reverse-proxy-net
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.fastapi
+    restart: always
+    environment:
+      - ENV=production
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    networks:
+      - reverse-proxy-net
+
+networks:
+  # 事前に作成した共通ネットワークに参加
+  reverse-proxy-net:
+    external: true

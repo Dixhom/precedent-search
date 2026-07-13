@@ -106,6 +106,14 @@ def startup_event():
         else:
             print(f"Warning: {vec_path} not found!")
 
+# 👇 ここを追記：起動時にモデル（ruri-large）も強制的にダウンロード・ロードさせる
+    try:
+        print("Pre-loading transformer model (ruri-large)...")
+        get_transformer_model("ruri-large")
+        print("Transformer model loaded successfully!")
+    except Exception as e:
+        print(f"Error pre-loading model: {str(e)}")
+
 # Hugging Face Model Cache
 active_model = None
 active_tokenizer = None

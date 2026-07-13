@@ -33,3 +33,7 @@
 6. `cd ../frontend`
 7. `npm install`
 8. `npm run dev`
+
+# サーバーに配置するファイル群
+
+`app/`にあります。

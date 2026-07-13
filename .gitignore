@@ -1,4 +1,3 @@
-app/
 frontend/dist/
 frontend/node_modules/
 data/embedding_model/
